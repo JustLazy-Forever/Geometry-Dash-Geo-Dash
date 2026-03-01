@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://t46vbck0heus"]
+
+[ext_resource type="Texture2D" uid="uid://c3nen7h0ah1vr" path="res://assets/images/Checkpoint (Flag Idle)(64x64).png" id="1_76ss4"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_32e5v"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_76ss4")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_76ss4"]
+size = Vector2(585, 47)
+
+[node name="Area2D" type="Area2D" unique_id=606372792]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=697103949]
+position = Vector2(320, 58)
+sprite_frames = SubResource("SpriteFrames_32e5v")
+autoplay = "default"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1159655606]
+light_mask = 4
+position = Vector2(323.5, 69.5)
+shape = SubResource("RectangleShape2D_76ss4")

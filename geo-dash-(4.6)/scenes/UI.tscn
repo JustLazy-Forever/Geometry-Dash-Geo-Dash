@@ -1,0 +1,79 @@
+[gd_scene format=3 uid="uid://vli7i2t850w8"]
+
+[ext_resource type="Texture2D" uid="uid://cg3mcpglry6yx" path="res://assets/images/background.png" id="1_5en4g"]
+[ext_resource type="FontFile" uid="uid://d2yo8td6j5xl7" path="res://assets/fonts/8514OEM.ttf" id="2_ua6yw"]
+[ext_resource type="Script" uid="uid://bip5n5mvblqqu" path="res://scripts/main_menu_button.gd" id="3_75u2n"]
+[ext_resource type="Texture2D" uid="uid://b7r0aomcwe1xq" path="res://assets/images/logo - Geo dash.png" id="4_ua6yw"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3wlde"]
+texture = ExtResource("1_5en4g")
+modulate_color = Color(0.5609549, 0.5609549, 0.5609549, 1)
+
+[sub_resource type="Theme" id="Theme_24e4x"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ukj8e"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_w7enk"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_aputy"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_7paak"]
+
+[node name="Control" type="Control" unique_id=504023292]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=2135884361]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_5en4g")
+
+[node name="Panel" type="Panel" parent="." unique_id=1604210096]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_3wlde")
+
+[node name="Start Game" type="Button" parent="." unique_id=1140870412]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -147.0
+offset_top = 57.0
+offset_right = 147.0
+offset_bottom = 138.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_24e4x")
+theme_override_colors/font_pressed_color = Color(0.3450193, 0.36430368, 0.3596374, 1)
+theme_override_colors/font_hover_color = Color(0.3831213, 0.44885796, 0.46835673, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_ua6yw")
+theme_override_font_sizes/font_size = 29
+theme_override_styles/normal = SubResource("StyleBoxEmpty_ukj8e")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_w7enk")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_aputy")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_7paak")
+text = "START GAME"
+expand_icon = true
+script = ExtResource("3_75u2n")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=318086668]
+position = Vector2(675, 279)
+texture = ExtResource("4_ua6yw")
+
+[connection signal="pressed" from="Start Game" to="Start Game" method="_on_pressed"]

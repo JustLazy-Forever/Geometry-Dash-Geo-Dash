@@ -1,0 +1,33 @@
+[gd_scene load_steps=5 format=3 uid="uid://dlehcs3oqadf1"]
+
+[ext_resource type="Texture2D" uid="uid://2u4hsin7067n" path="res://assets/images/icon.svg" id="1_xkndl"]
+[ext_resource type="PackedScene" uid="uid://bfnddrnv3ia4r" path="res://scenes/player.tscn" id="2_u44n3"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_xkndl"]
+distance = -648.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wbfu4"]
+size = Vector2(127, 129)
+
+[node name="Game" type="Node2D"]
+
+[node name="Player" parent="." instance=ExtResource("2_u44n3")]
+position = Vector2(513, 487.00003)
+scale = Vector2(3, 3)
+
+[node name="Boundary" type="StaticBody2D" parent="."]
+metadata/_edit_group_ = true
+
+[node name="boundary_shape" type="CollisionShape2D" parent="Boundary"]
+shape = SubResource("WorldBoundaryShape2D_xkndl")
+
+[node name="Floor" type="StaticBody2D" parent="."]
+position = Vector2(517, 582)
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Floor"]
+position = Vector2(1.5, 0.5)
+shape = SubResource("RectangleShape2D_wbfu4")
+
+[node name="Sprite2D" type="Sprite2D" parent="Floor"]
+texture = ExtResource("1_xkndl")

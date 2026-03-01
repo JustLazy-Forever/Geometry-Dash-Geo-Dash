@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://d12wewin75fl5"]
+
+[ext_resource type="AudioStream" uid="uid://dlc6ybcfkcafh" path="res://assets/sounds/StereoMadness.mp3.wav.wav" id="1_2yylv"]
+[ext_resource type="Script" uid="uid://cy85c0wlseg3n" path="res://scripts/bg_music.gd" id="2_2yylv"]
+
+[node name="BGMusic" type="AudioStreamPlayer2D" unique_id=660245337]
+process_mode = 3
+process_thread_group = 1
+process_thread_group_order = 0
+process_thread_messages = 0
+stream = ExtResource("1_2yylv")
+autoplay = true
+script = ExtResource("2_2yylv")

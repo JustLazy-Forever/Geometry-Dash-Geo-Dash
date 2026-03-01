@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://dshmu8hodsu5t"]
+
+[ext_resource type="Script" uid="uid://bw5x4kc42iclq" path="res://scripts/spikes.gd" id="1_5pg7g"]
+
+[sub_resource type="Gradient" id="Gradient_5pg7g"]
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_xbcdo"]
+gradient = SubResource("Gradient_5pg7g")
+fill_from = Vector2(0.52136755, 0)
+fill_to = Vector2(0.517094, 0.115384616)
+
+[node name="spikes" type="Area2D" unique_id=1816195205]
+scale = Vector2(3.37, 3.37)
+script = ExtResource("1_5pg7g")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1367112777]
+modulate = Color(0, 0, 0, 1)
+scale = Vector2(1.0624999, 1.0937499)
+polygon = PackedVector2Array(0, -9.766852, -9.495549, 8.952948, 8.936988, 8.952948)
+
+[node name="Polygon2D" type="Polygon2D" parent="." unique_id=1605069519]
+position = Vector2(-26.112762, -2.0771515)
+scale = Vector2(1.185, 1.185)
+color = Color(0.56078434, 0.101960786, 0.56078434, 1)
+texture = SubResource("GradientTexture2D_xbcdo")
+polygon = PackedVector2Array(21.958458, -7.715134, 13.649853, 10.089022, 30.267063, 10.089022)
